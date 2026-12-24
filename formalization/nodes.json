@@ -1,0 +1,209 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:gupta-ferguson-2026-sharp-distinct-odd-semiprime-labelings:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "51a1f31dab615c9f51e42ac189163bd6fdb243a8",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/51a1f31dab615c9f51e42ac189163bd6fdb243a8/D5/S3/Combinatorics/Graph/Fourier/GuptaSharpOddSemiprime.lean#L557"
+      },
+      "lineage": "collected:gupta-ferguson-2026-sharp-distinct-odd-semiprime-labelings:s1",
+      "macros": {
+        "\\F": "\\mathbb F",
+        "\\FR": "\\operatorname{FR}",
+        "\\Z": "\\mathbb Z"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "gupta-ferguson-2026-sharp-distinct-odd-semiprime-labelings",
+      "scope": "in_scope",
+      "statement": "Let $p,q$ be distinct odd primes, $R=\\Z/(pq)\\Z$, $G$ a simple graph with\nan edge, and $\\pi:R\\to V(G)$ a bijection. Then $\\pi$ is sharp, meaning its\nFourier ratio equals the sum of the absolute adjacency eigenvalues divided\nby the square root of twice the edge count, if and only if there are\na unit $a$ of $R$ and a nonempty subset $S$ of $R$ satisfying\n\\[\n a^2=1,\\qquad -aS=S,\\qquad S\\cap (1-a)R=\\varnothing,\n \\qquad\n \\pi(x)\\sim_G\\pi(y)\\ \\Longleftrightarrow\\ y-ax\\in S\n \\quad(x,y\\in R),\n\\]\nwhere $\\sim_G$ denotes adjacency.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp cyclic labelings at products of two distinct odd primes — Answering Gupta et al.'s classification question",
+      "toolchain": null,
+      "version": 1,
+      "work": "gupta-ferguson-2026-sharp-distinct-odd-semiprime-labelings"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:gupta-ferguson-2026-sharp-distinct-odd-semiprime-labelings:1:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "51a1f31dab615c9f51e42ac189163bd6fdb243a8",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/51a1f31dab615c9f51e42ac189163bd6fdb243a8/D5/S3/Combinatorics/Graph/Fourier/GuptaSharpOddSemiprime.lean#L557"
+      },
+      "lineage": "collected:gupta-ferguson-2026-sharp-distinct-odd-semiprime-labelings:s2",
+      "macros": {
+        "\\F": "\\mathbb F",
+        "\\FR": "\\operatorname{FR}",
+        "\\Z": "\\mathbb Z"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "gupta-ferguson-2026-sharp-distinct-odd-semiprime-labelings",
+      "scope": "in_scope",
+      "statement": "A simple graph $G$ with an edge on $N=pq$ vertices, for distinct odd primes\n$p,q$, admits a sharp cyclic labeling if and only if there exist an $N$-cycle\n$T$ on its vertices and an integer $a$ with $a^2\\equiv1\\pmod N$ such that\n\\[\n u\\sim_G v\\ \\Longleftrightarrow\\ Tu\\sim_G T^a v\\qquad(u,v\\in V(G)).\n\\]\nIn the labeling along $T$, the directed edges split into $d$ disjoint graphs of\naffine maps, where $d$ is the common degree. This is the minimum number\nof graphs of functions whose union is the directed edge set.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp cyclic labelings at products of two distinct odd primes — Answering Gupta et al.'s classification question",
+      "toolchain": null,
+      "version": 1,
+      "work": "gupta-ferguson-2026-sharp-distinct-odd-semiprime-labelings"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:gupta-ferguson-2026-sharp-distinct-odd-semiprime-labelings:1:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "51a1f31dab615c9f51e42ac189163bd6fdb243a8",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/51a1f31dab615c9f51e42ac189163bd6fdb243a8/D5/S3/Combinatorics/Graph/Fourier/GuptaSharpOddSemiprime.lean#L557"
+      },
+      "lineage": "collected:gupta-ferguson-2026-sharp-distinct-odd-semiprime-labelings:s3",
+      "macros": {
+        "\\F": "\\mathbb F",
+        "\\FR": "\\operatorname{FR}",
+        "\\Z": "\\mathbb Z"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "gupta-ferguson-2026-sharp-distinct-odd-semiprime-labelings",
+      "scope": "in_scope",
+      "statement": "Let $p,q$ be distinct odd primes and $N=pq$. For each simple graph on\n$\\Z/N\\Z$ with an edge and a sharp identity labeling, give the graph weight\n$t^{d/2}$, where $d$ is its degree and $M$ its adjacency matrix. The multiplier $a$ in the rule\n$M(x,y)=M(0,y-ax)$ with $a^2=1$ has exactly two choices if two distinct\nvertices have the same neighborhood, and one choice otherwise. The sum\nof the weights over the labeled graphs is\n\\[\n (1+t)^{(N-1)/2}-1+\n \\sum_{(r,s)\\in\\{(p,q),(q,p)\\}}\n \\left((1+t)^{s(r-1)/2}-(1+t^s)^{(r-1)/2}\\right).\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp cyclic labelings at products of two distinct odd primes — Answering Gupta et al.'s classification question",
+      "toolchain": null,
+      "version": 1,
+      "work": "gupta-ferguson-2026-sharp-distinct-odd-semiprime-labelings"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:gupta-ferguson-2026-sharp-distinct-odd-semiprime-labelings:1:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "51a1f31dab615c9f51e42ac189163bd6fdb243a8",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/51a1f31dab615c9f51e42ac189163bd6fdb243a8/D5/S3/Combinatorics/Graph/Fourier/GuptaSharpOddSemiprime.lean#L557"
+      },
+      "lineage": "collected:gupta-ferguson-2026-sharp-distinct-odd-semiprime-labelings:s4",
+      "macros": {
+        "\\F": "\\mathbb F",
+        "\\FR": "\\operatorname{FR}",
+        "\\Z": "\\mathbb Z"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "gupta-ferguson-2026-sharp-distinct-odd-semiprime-labelings",
+      "scope": "in_scope",
+      "statement": "Let $N=pq$ for distinct odd primes $p,q$. Fix a simple graph with $s>0$\nedges and adjacency matrix $M$ indexed by $R=\\Z/N\\Z$. For each\n$a\\in R$ with $a^2=1$ and $a\\ne-1$, set\n\\[\n L_a=(1-a)R,\\qquad n_z=\\sum_{x\\in R}M(x,ax+z)\\quad(z\\in R).\n\\]\nChoose one representative from each pair $\\{z,-az\\}$ outside $L_a$ to\nform $P_a$. Put $h_a=\\tfrac12\\sum_{z\\in L_a} n_z$. The minimum number of edge\nadditions or deletions making the identity labeling sharp is\n\\[\n D=\\min_a\\left[h_a+\\sum_{z\\in P_a}\\min(n_z,N-n_z)\n       +\\max\\{0,N-2\\max_{z\\in P_a}n_z\\}\\right].\n\\]\nWith $U_{kx}=N^{-1/2}e^{-2\\pi ikx/N}$, put\n$W_a=\\sum_{j\\ne ak}|(UMU^*)_{jk}|^2$, summed over $j,k\\in R$.\nIf $h_a+W_a<s$ for one such $a$, then $D\\le h_a+W_a$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp cyclic labelings at products of two distinct odd primes — Answering Gupta et al.'s classification question",
+      "toolchain": null,
+      "version": 1,
+      "work": "gupta-ferguson-2026-sharp-distinct-odd-semiprime-labelings"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "contributor": null,
+      "identity": "collected:gupta-ferguson-2026-sharp-distinct-odd-semiprime-labelings:1:s5",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "51a1f31dab615c9f51e42ac189163bd6fdb243a8",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/51a1f31dab615c9f51e42ac189163bd6fdb243a8/D5/S3/Combinatorics/Graph/Fourier/GuptaSharpOddSemiprime.lean#L557"
+      },
+      "lineage": "collected:gupta-ferguson-2026-sharp-distinct-odd-semiprime-labelings:s5",
+      "macros": {
+        "\\F": "\\mathbb F",
+        "\\FR": "\\operatorname{FR}",
+        "\\Z": "\\mathbb Z"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "gupta-ferguson-2026-sharp-distinct-odd-semiprime-labelings",
+      "scope": "in_scope",
+      "statement": "Let $M$ be the adjacency matrix of a simple graph with an edge in a sharp\ncyclic labeling of order $N$, and let $d$ be its common degree. Let $P$\nproject orthogonally onto the eigenspace of $dI-M$ at eigenvalue $\\lambda$,\nof dimension $m$. For $U_{kx}=N^{-1/2}e^{-2\\pi ikx/N}$ let $b$ count\nunordered pairs $\\{i,j\\}$ with $i\\ne j$ and\n$|(UMU^*)_{ij}|=|d-\\lambda|>0$. With entrywise norms,\n\\[\n \\FR(P)=\\frac{\\|UPU\\|_1}{\\|UPU\\|_2}=\\frac{m+b}{\\sqrt m},\\qquad\n D_4(P)=\\frac{\\|UPU\\|_2^4}{\\|UPU\\|_4^4}=\\frac{m^2}{m-3b/4}.\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp cyclic labelings at products of two distinct odd primes — Answering Gupta et al.'s classification question",
+      "toolchain": null,
+      "version": 1,
+      "work": "gupta-ferguson-2026-sharp-distinct-odd-semiprime-labelings"
+    }
+  ]
+}

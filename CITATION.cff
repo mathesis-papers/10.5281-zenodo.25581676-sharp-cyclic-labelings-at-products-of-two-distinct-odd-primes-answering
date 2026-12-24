@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Sharp cyclic labelings at products of two distinct odd primes — Answering Gupta et al.'s classification question"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-23"
+version: "1"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/gupta-ferguson-2026-sharp-distinct-odd-semiprime-labelings?version=1"
+license: "CC-BY-4.0"

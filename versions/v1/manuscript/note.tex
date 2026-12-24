@@ -1,0 +1,410 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Sharp cyclic labelings at products of two distinct odd primes — Answering Gupta et al.'s classification question},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Fourier analysis of graphs; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\F}{\mathbb F}
+\newcommand{\FR}{\operatorname{FR}}
+\title{Sharp cyclic labelings at products of two distinct odd primes\\[2pt] {\large Answering Gupta et al.'s classification question}}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{23 December 2026}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+For orders $pq$ with $p,q$ distinct odd primes, we answer Question~12.1
+of Gupta et al.\ (arXiv:2610.31807v1, p.~37) by proving that a common multiplier
+governs all active Fourier orbits of a sharp cyclic labeling.
+For simple graphs with an edge, the sharp labelings are exactly the cyclic
+generalized Cayley presentations given by the affine involution construction
+of Gupta, A.~Iosevich, J.~Iosevich, Song and Tian. We count the graphs by degree and give an exact formula
+for the fewest edge edits needed to make a fixed labeling sharp.
+\end{abstract}
+
+\section{The classification question}
+Gupta, Ferguson, A.~Iosevich, J.~Iosevich, Tian and Song pose the following
+question in \cite[Question 12.1, p.~37]{add}.
+\begin{quote}
+Can the Boolean constraints in the normal form of Section 4 be replaced by a
+structural description of all sharp graphs? In particular, what is the
+classification at powers of two and at orders with several distinct prime divisors?
+\end{quote}
+We treat the last clause for a product of two distinct odd primes. At odd
+prime powers every sharp labeling is circulant (adjacency depends only on $y-x$) \cite[Theorem 4.6, pp.~13--14]{add}.
+Already on 15 vertices, the same authors give a sharp graph that fails to be
+vertex-transitive \cite[Example 4.8, pp.~14--15]{add}. Its adjacency rule uses a difference
+modulo three and a sum modulo five. We show that, apart from circulants and
+interchanging the factors, the difference and sum rule exhausts the possibilities.
+
+Write $R=\Z/N\Z$ and $\zeta=\exp(2\pi i/N)$. A bijection $\pi$ from $R$ to
+the vertices gives the adjacency matrix $M(x,y)$ in that order. Put
+$U_{kx}=N^{-1/2}\zeta^{-kx}$. For a simple graph $G$ with $s>0$ edges, write
+$E(G)$ for the sum of the absolute adjacency eigenvalues \cite{gut}.
+For a nonzero matrix $A$ put $\FR(A)=\|UAU\|_1/\|UAU\|_2$ with entrywise norms
+\cite[(2.1)--(2.2)]{kernel}. Gupta and Iosevich \cite[Theorem 4.3]{kernel} give
+\[
+ \FR(G,\pi)=\FR(M)
+ \ \ge\ \frac{E(G)}{\sqrt{2s}}.
+\]
+Equality defines a \emph{sharp} labeling \cite[Definition 3.12, p.~8]{add}.
+
+\begin{theorem}\label{main}
+Let $p,q$ be distinct odd primes, $R=\Z/(pq)\Z$, $G$ a simple graph with
+an edge, and $\pi:R\to V(G)$ a bijection. Then $\pi$ is sharp, meaning its
+Fourier ratio equals the sum of the absolute adjacency eigenvalues divided
+by the square root of twice the edge count, if and only if there are
+a unit $a$ of $R$ and a nonempty subset $S$ of $R$ satisfying
+\[
+ a^2=1,\qquad -aS=S,\qquad S\cap (1-a)R=\varnothing,
+ \qquad
+ \pi(x)\sim_G\pi(y)\ \Longleftrightarrow\ y-ax\in S
+ \quad(x,y\in R),
+\]
+where $\sim_G$ denotes adjacency.
+\end{theorem}
+
+\newpage
+\section{Why one multiplier suffices}
+\begin{proof}[Proof of Theorem~\ref{main}]
+Set $N=pq$. We use the equality criterion of
+\cite[Theorem 2.1]{edge} and \cite[Theorem 3.13]{add}, whose matrix form is
+\cite[Appendix C, Lemma 3]{zhu}. Indeed, $B=UMU^*$ differs from $UMU$ by
+the column permutation $k\mapsto-k$. Its Frobenius norm is $\sqrt{2s}$,
+and the sum of its singular values is $E(G)$ by unitary invariance.
+Thus sharpness means equality between the entrywise $1$-norm of $B$ and
+the sum of its singular values. By the criterion, this holds exactly when
+each row and column has at most one nonzero entry.
+
+For sufficiency, the circulant case is \cite[Theorem 5.1]{kernel}.
+For all $a$ we use the affine involution construction of
+\cite[Theorem 2.16, pp.~9--10]{edge}, also \cite[Proposition 4.7]{add}.
+The step condition excludes loops, and $x-ay=-a(y-ax)$ gives symmetry.
+For $\chi_k(x)=N^{-1/2}\zeta^{kx}$, substitution of $y=ax+z$ gives
+\[
+ (M\chi_k)(x)=\chi_{ak}(x)\sum_{z\in S}\zeta^{kz}.
+\]
+Since $k\mapsto ak$ permutes $R$, this is the required support condition.
+
+\paragraph{Active frequencies.}
+Suppose conversely that $\pi$ is sharp. We recall the involution form
+\cite[Proposition 2.3]{edge}, \cite[Theorem 4.1 and (4.4)]{add}.
+Let $\Omega$ index the nonzero columns of $B$, and write $c_k=B_{\tau(k),k}$
+for the unique nonzero entry of column $k\in\Omega$. As $B$ is Hermitian,
+$\tau$ is an involution of $\Omega$. Also $B_{00}=2s/N>0$, so $\tau(0)=0$.
+Fourier inversion and the zero diagonal give
+\begin{align}
+ M(x,y)&=\frac1N\sum_{k\in\Omega} c_k\zeta^{\tau(k)x-ky},\label{inv}\\
+ \sum_{\substack{k\in\Omega\\\tau(k)-k=h}}c_k&=0
+ \qquad(h\in R).\label{diag}
+\end{align}
+Indeed, set $y=x$ in \eqref{inv} and compare coefficients of $\zeta^{hx}$,
+as in the proof of \cite[Theorem 4.6, pp.~13--14]{add}. In particular, no difference
+$\tau(k)-k$ can occur just once.
+
+Identify $R$ with $\F_p\times\F_q$ by the Chinese remainder theorem.
+The key arithmetic restriction is \cite[Proposition 4.5, p.~13]{add}.
+For a unit $u$, the automorphism $\zeta\mapsto\zeta^u$ sends $B_{ij}$ to
+$B_{ui,uj}$ since $M$ has integer entries. Thus $u\Omega=\Omega$ and
+$\tau(uk)=u\tau(k)$. The stabilizers of $k$ and $\tau(k)$ agree by
+involutivity. Independent scaling in the two fields gives four orbits,
+distinguished by which coordinates vanish. Their stabilizers are distinct
+because each field has a nontrivial unit. On each active orbit, the ratios
+of corresponding nonzero coordinates of $\tau(k)$ and $k$ are constant
+by equivariance, and their squares are one. Hence each nonzero coordinate
+has a sign, initially depending on the orbit.
+
+\paragraph{The diagonal restriction.}
+Call the orbit with both coordinates nonzero the mixed orbit.
+If it is absent or has signs $(+,+)$, a negative sign on either axis
+would give a difference $-2k$ occurring only once. Indeed, doubling is
+injective and the other axis cannot give this nonzero difference.
+Thus $\tau(k)=k$ throughout. Signs $(-,-)$ on the mixed orbit are likewise
+impossible, since $-2k$ would have both coordinates nonzero and again
+occur just once.
+
+After interchanging the fields if needed, the remaining mixed signs are
+$(+,-)$. All mixed differences then lie on the second axis. A negative
+sign on the first axis is impossible by the same singleton argument.
+If the second axis is absent or has negative sign, the multiplier $(1,-1)$
+works everywhere. It remains to consider a positive sign on the second axis.
+
+\newpage
+\paragraph{Independent sum and difference.}
+Write $x=(u,v)$ and $y=(u',v')$. Put
+$d=u'-u$, $r=v'+v$, and $t=v'-v$. In \eqref{inv} the mixed terms and
+the first-axis terms depend only on $(d,r)$, since their exponent is
+$-k(y-(1,-1)x)$ in $R$. The second-axis terms depend only on $t$.
+Taking real parts and including the constant term in $F$ gives
+\[
+ M(x,y)=F(d,r)+H(t).
+\]
+For each $d$, the pair $(r,t)$ ranges independently over $\F_q^2$,
+since $v=(r-t)/2$ and $v'=(r+t)/2$. If $H$ is constant, $M$ depends
+only on $y-(1,-1)x$. Otherwise choose $t_0,t_1$ with $H(t_0)<H(t_1)$.
+If for some $d$ one had $F(d,r_0)<F(d,r_1)$, then
+\[
+ F(d,r_0)+H(t_0)<F(d,r_1)+H(t_0)<F(d,r_1)+H(t_1)
+\]
+would give three distinct entries in $\{0,1\}$. Hence $F$ depends only on
+$d$, and $M$ depends only on $y-x$.
+
+In all cases $M(x,y)=M(0,y-ax)$ for some $a^2=1$. When $\tau(k)=ak$
+this follows directly from \eqref{inv}. Set $S=\{z:M(0,z)=1\}$.
+An edge makes $S$ nonempty. Symmetry gives $M(0,z)=M(z,0)=M(0,-az)$,
+and $M(x,x)=0$ excludes every $(1-a)x$ from $S$.
+\end{proof}
+
+\section{A cycle criterion and a count by degree}
+The step rule in Theorem~\ref{main} is the generalized Cayley graph
+construction of Maru\v{s}i\v{c}, Scapellato and Zagaglia Salvi \cite{mss}.
+Indeed, in \cite[Definition 1.1]{hkt}, the automorphism $x\mapsto ax$
+gives the step $-ax+y$. The difference and sum coordinates are the cyclic
+case of \cite[Proposition 2.5, pp.~3--4]{hkt}. Theorem~\ref{main} forces this
+presentation in the given labels.
+
+The first question in \cite[Section~7, p.~32]{edge} concerns a graph-theoretic
+criterion for equality. At these orders, it suffices to find one cycle on the
+vertex set that acts on the two ends of an edge by possibly different powers.
+
+\begin{corollary}\label{cycle}
+A simple graph $G$ with an edge on $N=pq$ vertices, for distinct odd primes
+$p,q$, admits a sharp cyclic labeling if and only if there exist an $N$-cycle
+$T$ on its vertices and an integer $a$ with $a^2\equiv1\pmod N$ such that
+\[
+ u\sim_G v\ \Longleftrightarrow\ Tu\sim_G T^a v\qquad(u,v\in V(G)).
+\]
+In the labeling along $T$, the directed edges split into $d$ disjoint graphs of
+affine maps, where $d$ is the common degree. This is the minimum number
+of graphs of functions whose union is the directed edge set.
+\end{corollary}
+\begin{proof}
+In Theorem~\ref{main}, adding $1$ to $x$ and $a$ to $y$ preserves $y-ax$.
+Conversely, label by $x\mapsto T^x u_0$ from any vertex $u_0$. Iterating
+the equivalence backwards $x$ times gives $M(x,y)=M(0,y-ax)$.
+Symmetry and the zero diagonal give the two step conditions as before.
+The maps $x\mapsto ax+z$ for $z\in S$ have disjoint graphs, paired under
+edge reversal by $z\mapsto-az$. Each row contains $d=|S|$ edges and each
+function accounts for at most one of them.
+\end{proof}
+
+This gives a decomposition without cancellation in the sharp case of the
+inverse problem in \cite[Question 11.2, p.~31]{kernel}. For a specified
+labeling, comparing the entries with row zero for the four possible $a$
+takes at most $4N^2$ comparisons. Finding a labeling is a separate problem
+\cite[Question 12.2, p.~37]{add}.
+
+\newpage
+\begin{corollary}\label{count}
+Let $p,q$ be distinct odd primes and $N=pq$. For each simple graph on
+$\Z/N\Z$ with an edge and a sharp identity labeling, give the graph weight
+$t^{d/2}$, where $d$ is its degree and $M$ its adjacency matrix. The multiplier $a$ in the rule
+$M(x,y)=M(0,y-ax)$ with $a^2=1$ has exactly two choices if two distinct
+vertices have the same neighborhood, and one choice otherwise. The sum
+of the weights over the labeled graphs is
+\[
+ (1+t)^{(N-1)/2}-1+
+ \sum_{(r,s)\in\{(p,q),(q,p)\}}
+ \left((1+t)^{s(r-1)/2}-(1+t^s)^{(r-1)/2}\right).
+\]
+\end{corollary}
+\begin{proof}
+Row zero determines $S$. A period is a shift preserving $S$. Two rows agree exactly when their indices
+differ by a period of $S$, since $a$ is a unit and preserves subgroups of
+the cyclic group \cite[Proposition 5.1]{hkt}. A nontrivial period subgroup
+must be one coordinate axis, since $S$ is nonempty and excludes zero.
+The rule then ignores that coordinate. The sign on the surviving
+coordinate must be positive, as a sum takes every value on the diagonal.
+Either sign works on the ignored coordinate. Conversely two multipliers
+$a\ne b$ force $M(0,z)=M(0,z+(a-b)x)$ for all $x,z$, giving a nonzero
+period. Circulancy in the repeated-row case also follows from the quotient
+argument in \cite[Lemmas 5.5, 5.7 and Theorem 5.8]{blow} and
+\cite[Theorem 4.6]{add}.
+
+The multiplier $-1$ forbids all steps since $2$ is a
+unit. For $a=1$ a nonempty selection of pairs $\{z,-z\}$ with $z\ne0$ gives
+the first term. For each ordering $(r,s)$ of the primes, use coordinates in
+$\F_r\times\F_s$ and take $a=(1,-1)$. The allowed pairs are
+$\{(i,j),(-i,j)\}$ with $i\ne0$. Each selected pair adds two to every degree.
+
+The duplicates with $a=1$ are precisely the choices independent of $j$.
+They select whole groups of $s$ pairs, giving the subtraction including
+the empty choice. The two mixed multipliers cannot both work since their
+difference is a unit.
+\end{proof}
+
+For $N=15$, setting $t=1$ gives $127+30+60=217$ labeled graphs.
+Example~4.8 of \cite[p.~14]{add} has $a=4$ and $S=\{1,2\}\times\{0,1\}$
+in $\F_3\times\F_5$. It contributes $t^2$ among the 30 extra graphs.
+
+\section{Editing edges with the labels fixed}
+Question~12.3 of \cite[p.~37]{add} asks when an approximate Fourier
+description gives a nearby simple graph. We treat approximation along a
+single multiplier, keeping track of the steps that would introduce loops.
+
+\begin{corollary}\label{edit}
+Let $N=pq$ for distinct odd primes $p,q$. Fix a simple graph with $s>0$
+edges and adjacency matrix $M$ indexed by $R=\Z/N\Z$. For each
+$a\in R$ with $a^2=1$ and $a\ne-1$, set
+\[
+ L_a=(1-a)R,\qquad n_z=\sum_{x\in R}M(x,ax+z)\quad(z\in R).
+\]
+Choose one representative from each pair $\{z,-az\}$ outside $L_a$ to
+form $P_a$. Put $h_a=\tfrac12\sum_{z\in L_a} n_z$. The minimum number of edge
+additions or deletions making the identity labeling sharp is
+\[
+ D=\min_a\left[h_a+\sum_{z\in P_a}\min(n_z,N-n_z)
+       +\max\{0,N-2\max_{z\in P_a}n_z\}\right].
+\]
+With $U_{kx}=N^{-1/2}e^{-2\pi ikx/N}$, put
+$W_a=\sum_{j\ne ak}|(UMU^*)_{jk}|^2$, summed over $j,k\in R$.
+If $h_a+W_a<s$ for one such $a$, then $D\le h_a+W_a$.
+\end{corollary}
+
+\newpage
+\begin{proof}
+Write $C_z=\{(x,ax+z):x\in R\}$. Reversing an ordered pair exchanges
+$C_z$ and $C_{-az}$, so $n_z=n_{-az}$. The fixed steps satisfy $(1+a)z=0$,
+equivalently $z\in L_a$, since then $z=(1-a)z/2$. Delete all $h_a$ edges
+there. Each remaining pair of classes has $N$ possible undirected edges,
+of which $n_z$ are present. By Theorem~\ref{main} we must take all or none
+of each pair. If all majorities favor deletion, the cheapest way to retain
+a nonempty graph is to reverse the decision at a largest $n_z$.
+This gives the final correction term. Each $P_a$ is nonempty since
+$a\ne-1$ and at least one coordinate of $a$ is $1$.
+
+Matrices constant on each $C_z$ form an $N$-dimensional subspace.
+The character calculation in the proof of Theorem~\ref{main}, applied to
+each singleton step, sends it under Fourier conjugation onto the
+$N$-dimensional space supported on $j=ak$. Thus $W_a$ is the squared
+Frobenius error of projection onto the class averages $n_z/N$, namely
+\[
+ W_a=\sum_{z\in R} n_z(1-n_z/N).
+\]
+For each allowed pair the contribution $2n_z(1-n_z/N)$ dominates
+$\min(n_z,N-n_z)$. Hence majority rounding with the forbidden steps
+deleted costs at most $h_a+W_a$. A cost below $s$ leaves an edge.
+\end{proof}
+
+In particular, if a matrix supported on $j=ak$ approximates
+$UMU^*$ with squared Frobenius error at most $\varepsilon s$ and
+$h_a\le\eta s$, where $\varepsilon,\eta\ge0$ and $\varepsilon+\eta<1$,
+then editing at most $(\varepsilon+\eta)s$ edges suffices. The general
+approximation in \cite[Corollary 10.2]{add} permits an arbitrary
+permutation and does not supply these hypotheses.
+
+\section{Spectral projectors}
+The final question in \cite[Section~7, p.~32]{edge} concerns the Fourier
+blocks contributing to an eigenspace. Their contributions can be counted
+at every order, extending the sufficient condition in
+\cite[Proposition 2.14]{edge} for a fixed sharp labeling.
+
+\begin{corollary}\label{proj}
+Let $M$ be the adjacency matrix of a simple graph with an edge in a sharp
+cyclic labeling of order $N$, and let $d$ be its common degree. Let $P$
+project orthogonally onto the eigenspace of $dI-M$ at eigenvalue $\lambda$,
+of dimension $m$. For $U_{kx}=N^{-1/2}e^{-2\pi ikx/N}$ let $b$ count
+unordered pairs $\{i,j\}$ with $i\ne j$ and
+$|(UMU^*)_{ij}|=|d-\lambda|>0$. With entrywise norms,
+\[
+ \FR(P)=\frac{\|UPU\|_1}{\|UPU\|_2}=\frac{m+b}{\sqrt m},\qquad
+ D_4(P)=\frac{\|UPU\|_2^4}{\|UPU\|_4^4}=\frac{m^2}{m-3b/4}.
+\]
+\end{corollary}
+\begin{proof}
+Regularity follows from \cite[Corollary 2.11]{edge}. By
+\cite[Theorem 4.1]{add} each counted pair gives a block
+$B=\left(\begin{smallmatrix}0&c\\\bar c&0\end{smallmatrix}\right)$ with eigenvalues
+$\pm|d-\lambda|$. Its contribution to $UPU^*$ is
+$(I+B/(d-\lambda))/2$, with four entries of modulus $1/2$.
+The other $m-b$ dimensions each contribute a diagonal one, including
+all zero modes when $d=\lambda$. The sums of first, second and fourth
+powers of the moduli are therefore $m+b,m,m-3b/4$, respectively.
+Reflecting columns gives $UPU$ with the same sums.
+\end{proof}
+
+\newpage
+The multiplicity bound \cite[Theorem 7.2]{kernel} and the collision bound
+\cite[Definition 2.1 and Theorem 11.1]{add} are thus both attained exactly when $b=0$,
+in agreement with \cite[Proposition 11.2]{add}. This tests a given
+labeling. A different labeling may change the projector ratio.
+
+\section*{Verification}
+The Lean declaration
+\href{https://github.com/the-omega-institute/trureturing/blob/51a1f31dab615c9f51e42ac189163bd6fdb243a8/D5/S3/Combinatorics/Graph/Fourier/GuptaSharpOddSemiprime.lean#L557}{\texttt{sharp\_iff\_twisted\_difference}}
+proves Theorem~\ref{main} for an arbitrary fixed bijection, with
+\href{https://github.com/the-omega-institute/trureturing/blob/51a1f31dab615c9f51e42ac189163bd6fdb243a8/D5/S3/Combinatorics/Graph/Fourier/GuptaSharpSpectralEquality.lean#L564}{\texttt{Sharp}}
+defined by the Fourier ratio equality. Corollaries~\ref{cycle}--\ref{proj} have written proofs.
+
+At order 15, the accompanying \texttt{count15.py} enumerates the admissible
+nonempty step sets for each of the four multipliers. It compares adjacency
+matrices entry by entry, retaining all vertex labels. To check sparsity,
+it computes the polynomial
+\[
+ P_{ik}(X)=\sum_{M(x,y)=1} X^{(ky-ix)\bmod 15}
+ \quad (i,k\in\Z/15\Z),
+\]
+using residues from $0$ to $14$. Since $15(UMU^*)_{ik}=P_{ik}(\zeta)$,
+the entry vanishes exactly when the remainder modulo the cyclotomic
+polynomial $\Phi_{15}$ is zero. For each of the 217 matrices, at most
+one remainder per column is nonzero. Completeness of the list follows
+from Theorem~\ref{main}. The script also checks each degree count and
+compares Corollary~\ref{edit} with direct minimization over the list for
+23,209 graphs, including every single-edge change to a listed graph.
+
+\begin{thebibliography}{9}
+\raggedright
+\bibitem{add}
+V.~Gupta, S.~Ferguson, A.~Iosevich, J.~Iosevich, H.~Tian and B.~Song,
+\emph{Additive energy and Fourier complexity of graphs},
+\href{https://arxiv.org/abs/2610.31807v1}{arXiv:2610.31807v1} (2026).
+\bibitem{gut}
+I.~Gutman, \emph{The energy of a graph}, Ber.\ Math.-Stat.\ Sekt.\ Forschungszent.\ Graz
+\textbf{103} (1978), 1--22. \href{https://zbmath.org/0402.05040}{Zbl 0402.05040}.
+\bibitem{kernel}
+V.~Gupta and A.~Iosevich,
+\emph{Fourier Ratios of Graph Kernels: Energy Bounds, Optimal Labelings, and Recovery},
+\href{https://arxiv.org/abs/2606.15475v2}{arXiv:2606.15475v2} (2026).
+\bibitem{edge}
+V.~Gupta, A.~Iosevich, J.~Iosevich, B.~Song and H.~Tian,
+\emph{Edge complexity of graphs},
+\href{https://arxiv.org/abs/2607.15598v1}{arXiv:2607.15598v1} (2026).
+\bibitem{mss}
+D.~Maru\v{s}i\v{c}, R.~Scapellato and N.~Zagaglia Salvi,
+\emph{Generalized Cayley graphs}, Discrete Math.\ \textbf{102} (1992), 279--285.
+\href{https://doi.org/10.1016/0012-365X(92)90121-U}{doi:10.1016/0012-365X(92)90121-U}.
+\bibitem{hkt}
+A.~Hujdurovi\'c, K.~Kutnar, P.~Petecki and A.~Tanana,
+\emph{On automorphisms and structural properties of generalized Cayley graphs},
+\href{https://arxiv.org/abs/1511.09467v2}{arXiv:1511.09467v2} (2015),
+\href{https://doi.org/10.2298/FIL1713033H}{Filomat \textbf{31} (2017), 4033--4040}.
+\bibitem{blow}
+S.~Ferguson, V.~Gupta, A.~Iosevich, J.~Iosevich, C.~Kelly, G.~Smith and S.~Yang,
+\emph{Edge complexity of complete bipartite and complete multipartite graphs},
+\href{https://arxiv.org/abs/2610.36276v1}{arXiv:2610.36276v1} (2026).
+\bibitem{zhu}
+H.~Zhu, M.~Hayashi and L.~Chen,
+\emph{Axiomatic and operational connections between the $l_1$-norm of coherence
+and negativity}, Phys.\ Rev.\ A \textbf{97} (2018), 022342.
+\href{https://doi.org/10.1103/PhysRevA.97.022342}{doi:10.1103/PhysRevA.97.022342}.
+\href{https://arxiv.org/abs/1704.02896v2}{arXiv:1704.02896v2}.
+\end{thebibliography}
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

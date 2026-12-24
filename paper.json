@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 91895,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "753bc03a1fe6fd084574f8f174e392e5ccd7416b36a582c834e49b5c3af5de83",
+      "sha256": "753bc03a1fe6fd084574f8f174e392e5ccd7416b36a582c834e49b5c3af5de83"
+    },
+    "source": {
+      "bytes": 11529,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "97f5515efa34dc13195055ca8f62969c426d2a047ae0c91c335f03b9c98435b1",
+      "sha256": "97f5515efa34dc13195055ca8f62969c426d2a047ae0c91c335f03b9c98435b1"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "For orders pq with p,q distinct odd primes, we answer Question 12.1 of Gupta et al. (arXiv:2610.31807v1, p. 37) by proving that a common multiplier governs all active Fourier orbits of a sharp cyclic labeling. For simple graphs with an edge, the sharp labelings are exactly the cyclic generalized Cayley presentations given by the affine involution construction of Gupta, A. Iosevich, J. Iosevich, Song and Tian. We count the graphs by degree and give an exact formula for the fewest edge edits needed to make a fixed labeling sharp.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 1,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "51a1f31dab615c9f51e42ac189163bd6fdb243a8",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/51a1f31dab615c9f51e42ac189163bd6fdb243a8/D5/S3/Combinatorics/Graph/Fourier/GuptaSharpOddSemiprime.lean#L557"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 91895,
+      "sha256": "753bc03a1fe6fd084574f8f174e392e5ccd7416b36a582c834e49b5c3af5de83",
+      "url": "/api/v1/collected-papers/gupta-ferguson-2026-sharp-distinct-odd-semiprime-labelings/files/pdf?version=1"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-23T21:22:06.713275553Z",
+    "record": "gupta-ferguson-2026-sharp-distinct-odd-semiprime-labelings",
+    "repository_name": "10.5281-zenodo.25581676-sharp-cyclic-labelings-at-products-of-two-distinct-odd-primes-answering",
+    "source": {
+      "bytes": 11529,
+      "sha256": "97f5515efa34dc13195055ca8f62969c426d2a047ae0c91c335f03b9c98435b1",
+      "url": "/api/v1/collected-papers/gupta-ferguson-2026-sharp-distinct-odd-semiprime-labelings/files/source?version=1"
+    },
+    "title": "Sharp cyclic labelings at products of two distinct odd primes — Answering Gupta et al.'s classification question",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-23T21:22:06.713275553Z",
+        "revision": "1",
+        "version": 1,
+        "version_label": null
+      }
+    ],
+    "work": "gupta-ferguson-2026-sharp-distinct-odd-semiprime-labelings"
+  }
+}
